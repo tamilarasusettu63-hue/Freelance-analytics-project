@@ -1,0 +1,17 @@
+📊 Finished a freelance-style analytics project: Do bigger discounts mean bigger profit?
+
+I analysed 6,000 orders from a (synthetic) Indian online retailer using SQL + Python.
+
+What I found:
+▪️ Margin drops from 29.4% (no discount) to 4.5% at 30% off
+▪️ Discounts of 20%+ bring 16% of revenue but only 8% of profit
+▪️ Q4 delivers 37% of yearly revenue, so plan stock and ads around it
+
+My recommendation: cap discounts for low-margin categories and keep deep offers for peak season or clearance.
+
+Skills practised: SQL (window functions), pandas, data storytelling, business recommendations.
+Next up: a Power BI dashboard for this and the PL-300 certification.
+
+Feedback welcome! 🙌
+
+#DataAnalytics #SQL #Python #PortfolioProject #DataAnalyst #Freelance #LearningInPublic #TrainingTrains
